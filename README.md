@@ -1,6 +1,6 @@
 # Spotizul — Interface web de streaming musical
 
-Projeto educacional desenvolvido por [Marco Caparra](https://github.com/marcocaparra) no DevClub para praticar HTML, CSS e JavaScript puro. A interface se inspira na página inicial do Spotify e apresenta um catálogo visual de artistas e álbuns. **O projeto não reproduz áudio.**
+Desenvolvi este projeto no DevClub para praticar HTML, CSS e JavaScript puro. A interface se inspira na página inicial do Spotify e apresenta um catálogo visual de artistas e álbuns. **O projeto não reproduz áudio.**
 
 ## Demonstração
 
@@ -33,3 +33,5 @@ Abra [index.html](index.html) no navegador a partir da pasta local. A página di
 3. Passe o mouse sobre os cartões e o botão **Entrar** para conferir as mudanças de cor.
 
 A busca, o login, a criação de playlists e a assinatura são elementos visuais. O catálogo usa dados locais e não se conecta à API do Spotify.
+
+[Meu perfil no GitHub](https://github.com/marcocaparra).
