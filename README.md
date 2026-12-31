@@ -1,56 +1,35 @@
-# 🎧 Spotizul
+# Spotizul — Interface web de streaming musical
 
-Replica visual da interface inicial do Spotify desenvolvida com **HTML5, CSS3 e JavaScript puro (vanilla)**.  
-Foco total em responsividade, estrutura semântica e manipulação dinâmica de conteúdo. O projeto não reproduz áudio: o objetivo foi consolidar conceitos fundamentais de front-end.
+Projeto educacional desenvolvido por [Marco Caparra](https://github.com/marcocaparra) no DevClub para praticar HTML, CSS e JavaScript puro. A interface se inspira na página inicial do Spotify e apresenta um catálogo visual de artistas e álbuns. **O projeto não reproduz áudio.**
 
----
+## Demonstração
 
-## 📸 Preview
+[Vídeo original do Spotizul no YouTube](https://youtu.be/e3_w-oMW2GA) — o YouTube indicou que o vídeo estava indisponível na última verificação.
 
-> 🎥 **Demo**: [Clique aqui para assistir](https://youtu.be/e3_w-oMW2GA)  
-> *(ou clique na imagem abaixo para ver o projeto rodando)*
+## Como funciona
 
----
+- [index.html](index.html) organiza a barra lateral, o campo de busca, as seções do catálogo e o banner de assinatura.
+- [scripts.js](scripts.js) aguarda o evento `DOMContentLoaded` e percorre duas listas locais para criar seis cartões de artistas e seis de álbuns. Cada cartão de álbum exibe a capa, o título e o nome do artista.
+- [styles.css](styles.css) usa Flexbox para distribuir as áreas da página e CSS Grid para ajustar as colunas ao espaço disponível. Botões e cartões mudam de cor ao passar o mouse.
+- [img/](img/) reúne as fotos dos artistas, as capas dos álbuns e o ícone da página.
 
-## 🚀 Funcionalidades implementadas
+Para incluir outro álbum, salve a capa em `img/` e adicione um objeto com `name`, `artist` e `image` à lista `albumsData`. O JavaScript cria o cartão ao recarregar a página.
 
-- ✅ Layout responsivo baseado na interface do Spotify
-- ✅ Seções dinâmicas com playlists e músicas em destaque
-- ✅ Estrutura modular com semântica em HTML5
-- ✅ Organização de estilos com CSS reutilizável
-- ✅ Manipulação DOM para inserção automática de cards via JavaScript
+## Execução local
 
----
-
-## 🛠️ Tecnologias utilizadas
-
-| Tecnologia | Função |
-|------------|--------|
-| HTML5      | Estrutura semântica da aplicação |
-| CSS3       | Estilização, responsividade e layout |
-| JavaScript | Manipulação DOM, dinamismo, modularidade de conteúdo |
-
----
-
-## 📁 Estrutura do Projeto
-📦 spotizul/
-┣ 📜 index.html # Página principal
-┣ 📜 style.css # Estilização global
-┣ 📜 script.js # Lógica de inserção dinâmica
-┗ 📜 README.md # Documentação
-
----
-
-## 🔧 Como executar localmente
+Com Git instalado, execute os comandos abaixo ou baixe e extraia o ZIP do repositório.
 
 ```bash
-git clone https://github.com/marcocaparra/Spotizul-ClubDev.git
-cd Spotizul-ClubDev
+git clone https://github.com/marcocaparra/SpotizulDevClub.git
+cd SpotizulDevClub
+```
 
----
+Abra [index.html](index.html) no navegador a partir da pasta local. A página dispensa servidor e instalação de pacotes. A fonte Poppins e os ícones do Font Awesome dependem de acesso à internet.
 
-Se quiser me dar um feedback ou trocar uma ideia:
-GitHub: @marcocaparra
-Email: marcocaparra.profissional@gmail.com
-WhatsApp: wa.me/5511945060948
-LinkedIn: https://www.linkedin.com/in/marco-caparra-b20b5a333/
+## Validação manual e limites
+
+1. Confira se aparecem seis artistas e seis álbuns com suas respectivas imagens.
+2. Redimensione a janela e observe a reorganização das colunas. Em telas estreitas, as margens fixas do cabeçalho podem exigir rolagem horizontal na área principal.
+3. Passe o mouse sobre os cartões e o botão **Entrar** para conferir as mudanças de cor.
+
+A busca, o login, a criação de playlists e a assinatura são elementos visuais. O catálogo usa dados locais e não se conecta à API do Spotify.
